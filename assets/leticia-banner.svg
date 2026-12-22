@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#F8D5EA"/><stop offset=".56" stop-color="#DFD3FA"/><stop offset="1" stop-color="#CFE8FC"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".62"/></pattern></defs>
+<rect width="960" height="300" rx="12" fill="url(#bg)"/><rect width="960" height="300" fill="url(#grid)"/>
+<rect x="28" y="22" width="904" height="254" rx="7" fill="#FBF8FF" stroke="#51466D" stroke-width="3"/>
+<rect x="29" y="23" width="902" height="35" rx="5" fill="#DFD3FA"/><path d="M29 58h902" stroke="#51466D" stroke-width="2"/>
+<g font-family="monospace" fill="#51466D"><text x="49" y="46" font-size="17" font-weight="bold">✿ leticia.exe — welcome</text><text x="854" y="46" font-size="20">─ □ ×</text></g>
+<rect x="58" y="88" width="520" height="140" fill="#fff" stroke="#CAB6E6" stroke-width="2"/>
+<g font-family="monospace" fill="#51466D"><text x="81" y="125" font-size="38" font-weight="bold">Maria Letícia ♡</text><text x="83" y="159" font-size="18">Desenvolvimento de sistemas</text><text x="83" y="186" font-size="18">IA aplicada · Automação</text><text x="83" y="210" font-size="14">✧ learning mode: ON</text></g>
+<g shape-rendering="crispEdges">
+<rect x="644" y="101" width="144" height="134" fill="#B991D1"/><rect x="652" y="93" width="128" height="142" fill="#51466D"/>
+<rect x="666" y="83" width="100" height="22" fill="#51466D"/><rect x="658" y="106" width="116" height="65" fill="#51466D"/>
+<rect x="677" y="113" width="82" height="68" fill="#E7B99E"/><rect x="670" y="113" width="20" height="65" fill="#5A3B38"/><rect x="747" y="113" width="20" height="68" fill="#5A3B38"/>
+<rect x="685" y="103" width="70" height="19" fill="#5A3B38"/><rect x="676" y="119" width="14" height="32" fill="#5A3B38"/><rect x="749" y="117" width="14" height="30" fill="#5A3B38"/>
+<rect x="693" y="141" width="10" height="6" fill="#51466D"/><rect x="733" y="141" width="10" height="6" fill="#51466D"/><rect x="715" y="161" width="13" height="5" fill="#B16F7C"/>
+<rect x="685" y="183" width="70" height="16" fill="#E7B99E"/><rect x="665" y="198" width="111" height="51" fill="#51466D"/><rect x="674" y="207" width="93" height="42" fill="#2E2B47"/>
+<rect x="654" y="245" width="133" height="8" fill="#51466D"/>
+</g>
+<rect x="803" y="134" width="91" height="75" rx="4" fill="#CFE8FC" stroke="#51466D" stroke-width="3"/><rect x="811" y="145" width="74" height="46" fill="#51466D"/><text x="818" y="173" fill="#F8D5EA" font-size="14" font-family="monospace">&gt; hi!</text><rect x="844" y="210" width="10" height="11" fill="#51466D"/><rect x="828" y="220" width="43" height="6" fill="#51466D"/>
+<g fill="#A579C0"><path d="M601 108h7v-7h7v7h7v7h-7v7h-7v-7h-7z"/><path d="M828 83h7v-7h7v7h7v7h-7v7h-7v-7h-7z"/></g>
+<g font-family="monospace" font-size="13" fill="#51466D"><text x="53" y="260">♡ aprender · construir · evoluir</text><text x="775" y="261">nova_pixel.exe</text></g>
+</svg>
