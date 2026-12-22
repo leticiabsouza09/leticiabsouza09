@@ -50,9 +50,12 @@ Tecnologias e conhecimentos em desenvolvimento:
 - FluêncIA — Fundação Bradesco
 - Engenharia de prompt eficaz para servidores públicos — ENAP
 
+
 ## 💌 Conecte-se comigo
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-F8D5EA?style=for-the-badge&logo=linkedin&logoColor=51466D)](https://www.linkedin.com/in/maria-leticia-souza)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-CFE8FC?style=for-the-badge&logo=linkedin&logoColor=51466D)](https://www.linkedin.com/in/maria-leticia-souza)
+[![Instagram](https://img.shields.io/badge/Instagram-F8D5EA?style=for-the-badge&logo=instagram&logoColor=51466D)](https://www.instagram.com/latissa_ss/)
+[![E-mail](https://img.shields.io/badge/E--mail-DFD3FA?style=for-the-badge&logo=gmail&logoColor=51466D)](mailto:leticiabsouza09@gmail.com)
 
 ---
 
