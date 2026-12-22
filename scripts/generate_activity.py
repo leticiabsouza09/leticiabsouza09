@@ -24,16 +24,19 @@ class CalendarParser(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.cells = {}
         self.tooltips = {}
+        self.tooltip_targets = {}
         self.current = None
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if a.get('data-date') and 'ContributionCalendar-day' in a.get('class', ''):
             date = a['data-date']
-            self.cells[date] = (int(a.get('data-level', 0)), a.get('aria-labelledby', ''))
-        if tag == 'tool-tip' and a.get('id'):
-            self.current = a['id']
+            self.cells[date] = (int(a.get('data-level', 0)), a.get('aria-labelledby', ''), a.get('id', ''), a.get('aria-label', '') or a.get('title', ''))
+        if tag == 'tool-tip' and (a.get('id') or a.get('for')):
+            self.current = a.get('id') or a.get('for')
             self.tooltips[self.current] = ''
+            if a.get('for'):
+                self.tooltip_targets[a['for']] = self.current
 
     def handle_data(self, data):
         if self.current:
@@ -45,8 +48,8 @@ class CalendarParser(HTMLParser):
 
     def snapshot(self, repos):
         records = []
-        for date, (level, tip) in sorted(self.cells.items()):
-            label = self.tooltips.get(tip, '')
+        for date, (level, tip, cell_id, label) in sorted(self.cells.items()):
+            label = self.tooltips.get(tip) or self.tooltips.get(self.tooltip_targets.get(cell_id, '')) or label
             match = re.search(r'([\d,]+)\s+contributions?\b', label, re.I)
             if level and not match:
                 raise ValueError(f'Missing public count for {date}')
@@ -108,7 +111,7 @@ def render(data):
         if marker not in labels:
             labels.add(marker)
             # Avoid clipping a partial final month.
-            if col < 51:
+            if col < 51 and not (date == dates[0] and date.day > 14):
                 out.append(f'<text x="{x}" y="135" font-family="monospace" font-size="11" fill="#d4c5dc">{month[date.month-1]}</text>')
     # A gentle recurring pixel snake moves across the real grid; the data remain visible.
     xleft, xright = x0+6, x0+(cols-1)*step+6
