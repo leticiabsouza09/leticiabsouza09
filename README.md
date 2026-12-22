@@ -1,32 +1,34 @@
 <div align="center">
 
-<img src="./assets/leticia-banner.svg" alt="Banner Leticia.exe: janela retrô em rosa, lavanda e azul, com mascote Nova em pixel art" width="100%"/>
+<img src="./assets/pixel-code-night.png" alt="Letícia Souza — Pixel &amp; Code. Estudante de ADS e inteligência artificial aplicada; ilustração pixel art de um cantinho de estudos à noite." width="100%"/>
 
-<br/>
+**Desenvolvimento de sistemas · Produtos digitais · Inteligência artificial aplicada**
 
-![Status](https://img.shields.io/badge/status-learning%20mode%20ON-F8D5EA?style=for-the-badge&labelColor=51466D)
-![Local](https://img.shields.io/badge/Pernambuco-Brasil-CFE8FC?style=for-the-badge&labelColor=51466D)
-
-**Estudante de ADS · Desenvolvimento de Sistemas · Inteligência Artificial Aplicada**
+[Sobre mim](#sobre-mim) · [Jornada](#jornada) · [Habilidades](#habilidades) · [Certificações](#certificações) · [Contato](#contato)
 
 </div>
 
 ---
 
-### 🎀 `about_me.txt` — Sobre mim
+## Sobre mim
 
-Formada em **Pedagogia** e graduanda em **Análise e Desenvolvimento de Sistemas**.
+Formada em **Pedagogia** e graduanda em **Análise e Desenvolvimento de Sistemas** na Faculdade Descomplica. Tenho interesse em desenvolvimento de sistemas, inteligência artificial aplicada e automação.
 
-Tenho interesse em desenvolvimento de sistemas, inteligência artificial aplicada e automação. Busco conectar teoria e prática por meio de projetos próprios, explorando soluções para problemas reais.
+Busco conectar teoria e prática por meio de projetos próprios, explorando soluções para problemas reais.
+
+**Meu objetivo:** construir minha trajetória em Engenharia de IA Aplicada.
+
+## Jornada
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🎓 `education.sys`
+### ☾ Formação
 
 **Análise e Desenvolvimento de Sistemas**  
-Faculdade Descomplica · em andamento
+Faculdade Descomplica  
+Em andamento · conclusão prevista em 2028
 
 **Pedagogia**  
 Ampli · concluída
@@ -34,66 +36,56 @@ Ampli · concluída
 </td>
 <td width="50%" valign="top">
 
-#### 🧠 `now_learning.exe`
+### ✦ Atualmente estudando
 
+- Ciência de dados e Machine Learning
 - Inteligência artificial generativa
 - Engenharia de prompts
-- Ciência de dados
-- Desenvolvimento de sistemas
+- Programação e bancos de dados
 - Automação e agentes de IA
 
 </td>
 </tr>
 </table>
 
-### 💻 `learning_lab.exe` — Tecnologias em aprendizado
+## Habilidades
+
+Conhecimentos em desenvolvimento por meio de estudos e prática.
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-DFD3FA?style=for-the-badge&logo=python&logoColor=51466D)
-![SQL](https://img.shields.io/badge/SQL-CFE8FC?style=for-the-badge&logo=postgresql&logoColor=51466D)
-![HTML](https://img.shields.io/badge/HTML-F8D5EA?style=for-the-badge&logo=html5&logoColor=51466D)
-![CSS](https://img.shields.io/badge/CSS-DFD3FA?style=for-the-badge&logo=css&logoColor=51466D)
-![Git](https://img.shields.io/badge/Git-CFE8FC?style=for-the-badge&logo=git&logoColor=51466D)
+![Python](https://img.shields.io/badge/Python-3B3049?style=for-the-badge&logo=python&logoColor=EFD0A2)
+![SQL](https://img.shields.io/badge/SQL-3B3049?style=for-the-badge&logo=postgresql&logoColor=EFD0A2)
+![HTML](https://img.shields.io/badge/HTML-3B3049?style=for-the-badge&logo=html5&logoColor=EFD0A2)
+![CSS](https://img.shields.io/badge/CSS-3B3049?style=for-the-badge&logo=css&logoColor=EFD0A2)
+![Git](https://img.shields.io/badge/Git-3B3049?style=for-the-badge&logo=git&logoColor=EFD0A2)
+![GitHub](https://img.shields.io/badge/GitHub-3B3049?style=for-the-badge&logo=github&logoColor=EFD0A2)
 
-<sub>Estudando e praticando — os ícones não representam nível avançado de domínio.</sub>
+![IA generativa](https://img.shields.io/badge/IA%20generativa-594B68?style=flat-square)
+![Engenharia de prompts](https://img.shields.io/badge/Engenharia%20de%20prompts-604C39?style=flat-square)
+![Automação](https://img.shields.io/badge/Automa%C3%A7%C3%A3o-46584D?style=flat-square)
 
 </div>
 
-### 📚 `certificates.zip` — Certificações
+## Certificações
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- **FluêncIA em Inteligência Artificial** — Fundação Bradesco
+- **Engenharia de prompt eficaz para servidores públicos** — Escola Nacional de Administração Pública (Enap)
 
-**✿ FluêncIA**  
-Fundação Bradesco
+## Atividade no GitHub
 
-</td>
-<td width="50%" valign="top">
+[Explorar repositórios públicos](https://github.com/leticiabsouza09?tab=repositories) · [Consultar contribuições](https://github.com/leticiabsouza09?tab=overview)
 
-**✿ Engenharia de prompt eficaz para servidores públicos**  
-Escola Nacional de Administração Pública (ENAP)
-
-</td>
-</tr>
-</table>
-
-### 📈 `github_activity.log`
-
-Minha atividade pública e minhas contribuições podem ser consultadas diretamente no [perfil do GitHub](https://github.com/leticiabsouza09?tab=overview) — sem números inventados ou imagens de serviços externos.
-
-### 💌 `contact_me.url` — Conecte-se comigo
+## Contato
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-CFE8FC?style=for-the-badge&logo=linkedin&logoColor=51466D)](https://www.linkedin.com/in/maria-leticia-souza)
-[![Instagram](https://img.shields.io/badge/Instagram-F8D5EA?style=for-the-badge&logo=instagram&logoColor=51466D)](https://www.instagram.com/latissa_ss/)
-[![E-mail](https://img.shields.io/badge/E--mail-DFD3FA?style=for-the-badge&logo=gmail&logoColor=51466D)](mailto:leticiabsouza09@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4B3C57?style=for-the-badge&logo=linkedin&logoColor=EFD0A2)](https://www.linkedin.com/in/maria-leticia-souza)
+[![Instagram](https://img.shields.io/badge/Instagram-59465B?style=for-the-badge&logo=instagram&logoColor=E9CDD9)](https://www.instagram.com/latissa_ss/)
+[![E-mail](https://img.shields.io/badge/E--mail-554039?style=for-the-badge&logo=gmail&logoColor=EFD0A2)](mailto:leticiabsouza09@gmail.com)
 
----
+<img src="./assets/pixel-code-divider.svg" alt="" width="100%"/>
 
-**♡ Aprendendo, criando e evoluindo ♡**  
-<sub>`Leticia.exe` · Kawaii Tech · Pixel Art & Y2K</sub>
+<sub>✦ Letícia Souza · Pixel &amp; Code ✦</sub>
 
 </div>
