@@ -1,0 +1,38 @@
+name: Atualizar atividade pública
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 10 * * *'
+  push:
+    paths:
+      - 'scripts/generate_activity.py'
+      - '.github/workflows/public-activity.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-public-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout do repositório do perfil
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Gerar calendário público
+        run: python3 scripts/generate_activity.py
+      - name: Salvar somente a imagem atualizada
+        run: |
+          if git diff --quiet -- assets/v3/activity.svg; then
+            echo "Sem alterações."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/v3/activity.svg
+          git commit -m "Atualizar atividade pública do perfil"
+          git push
