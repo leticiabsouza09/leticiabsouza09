@@ -1,8 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v3/maria-night.png"/>
-  <img src="./assets/v3/maria-night-animated.svg" alt="Maria Letícia. Estudante de ADS e inteligência artificial aplicada; cantinho de estudos noturno em pixel art." width="100%"/>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/v3/maria-night.png"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v3/maria-night-animated.svg"/>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v4/maria-dawn.png"/>
+  <img src="./assets/v4/maria-dawn-animated.svg" alt="Maria Letícia. Estudante de ADS e inteligência artificial aplicada; cantinho de estudos em pixel art." width="100%"/>
 </picture>
 
 **Desenvolvimento de sistemas · Produtos digitais · Inteligência artificial aplicada**
@@ -12,13 +14,15 @@
 <a href="#habilidades"><img src="./assets/v3/skills.svg" alt="Habilidades" width="48%"/></a>
 <a href="#certificações"><img src="./assets/v3/certificates.svg" alt="Certificações" width="48%"/></a>
 
-[Atividade no GitHub](#atividade-no-github) · [Contato](#contato)
+[Projetos de prática](#projetos-de-prática) · [Atividade no GitHub](#atividade-no-github) · [Contato](#contato)
 
 </div>
 
 ---
 
 ## Sobre mim
+
+<img align="right" src="./assets/v4/maria-sprite.png" width="86" alt="Personagem ilustrada de Maria Letícia com um notebook"/>
 
 Formada em **Pedagogia** e graduanda em **Análise e Desenvolvimento de Sistemas** na Faculdade Descomplica.
 
@@ -64,6 +68,21 @@ Conhecimentos em desenvolvimento por meio de estudos e prática.
 <img src="./assets/v3/skill-lab.svg" alt="Python, SQL, HTML, CSS, Git e GitHub — tecnologias em aprendizado." width="100%"/>
 
 Inteligência artificial generativa · Engenharia de prompts · Automação
+
+## Projetos de prática
+
+Uma seleção de projetos públicos que desenvolvi durante meus estudos.
+
+<div align="center">
+
+<a href="https://github.com/leticiabsouza09/encantos-literarios"><img src="./assets/v4/project-encantos.svg" alt="Encantos Literários — landing page de um clube de assinatura" width="48%"/></a>
+<a href="https://github.com/leticiabsouza09/calculadora-redonda"><img src="./assets/v4/project-calculadora.svg" alt="Calculadora Redonda — aplicação desktop em Python e Tkinter" width="48%"/></a>
+<a href="https://github.com/leticiabsouza09/travelgram"><img src="./assets/v4/project-travelgram.svg" alt="Travelgram — perfil fictício de viagens em HTML e CSS" width="48%"/></a>
+<a href="https://github.com/leticiabsouza09/tech-news-portal"><img src="./assets/v4/project-technews.svg" alt="Tech News — portal de notícias de tecnologia" width="48%"/></a>
+
+[Todos os repositórios públicos](https://github.com/leticiabsouza09?tab=repositories)
+
+</div>
 
 ## Certificações
 

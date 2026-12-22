@@ -93,7 +93,7 @@ def render(data):
     out = ['<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="t d">',
            '<title id="t">Atividade pública no GitHub</title>',
            f'<desc id="d">{total} contribuições exibidas no calendário público, {active} dias ativos e {data["public_repos"]} repositórios públicos.</desc>',
-           '<style>@media (prefers-reduced-motion:reduce){.snake{display:none}}</style>',
+           '<style>@media (prefers-reduced-motion:reduce){.snake{display:none}}@media (prefers-color-scheme:light){rect[fill="#282337"]{fill:#F8F0E6}rect[fill="#40354c"]{fill:#E4D8E8}rect[fill="#786285"]{fill:#C0A9C8}rect[fill="#a48ca7"]{fill:#9673A6}rect[fill="#d0a889"]{fill:#795689}rect[fill="#f6d69c"]{fill:#51355D}g[fill="#f4dfba"],text[fill="#d4c5dc"],g[fill="#d4c5dc"]{fill:#523952}rect[stroke="#65556e"],path[stroke="#65556e"]{stroke:#AF97AC}}</style>',
            '<rect x="1" y="1" width="958" height="298" rx="8" fill="#282337" stroke="#AA8F72" stroke-width="2"/>',
            '<rect x="9" y="9" width="942" height="282" rx="4" fill="none" stroke="#65556e"/>',
            '<g font-family="monospace" fill="#f4dfba"><text x="32" y="32" font-size="17" font-weight="bold" letter-spacing="1">✦ ATIVIDADE NO GITHUB</text>']
