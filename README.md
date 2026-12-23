@@ -14,7 +14,7 @@
 <a href="#habilidades"><img src="./assets/v3/skills.svg" alt="Habilidades" width="48%"/></a>
 <a href="#certificações"><img src="./assets/v3/certificates.svg" alt="Certificações" width="48%"/></a>
 
-[Projetos de prática](#projetos-de-prática) · [Atividade no GitHub](#atividade-no-github) · [Contato](#contato)
+[Projetos em destaque](#projetos-em-destaque) · [Projetos de prática](#projetos-de-prática) · [Atividade no GitHub](#atividade-no-github) · [Contato](#contato)
 
 </div>
 
@@ -71,6 +71,22 @@ Conhecimentos em desenvolvimento por meio de estudos e prática.
 <img src="./assets/v3/skill-lab.svg" alt="Python, SQL, HTML, CSS, Git e GitHub — tecnologias em aprendizado." width="100%"/>
 
 <img src="./assets/v5/ai-lab.svg" alt="Laboratório de estudos: IA generativa, dados, Python, SQL, automação, agentes e engenharia de prompts." width="100%"/>
+
+## Projetos em destaque
+
+Minha prática conecta engenharia de IA aplicada, desenvolvimento de sistemas, produtos digitais e educação. Os projetos abaixo estão em desenvolvimento, homologação ou revisão — não representam lançamentos comerciais concluídos.
+
+| Projeto | Área | Situação |
+| --- | --- | --- |
+| **[System Teacher](https://github.com/leticiabsouza09/system-teacher)** | Aprendizagem personalizada com IA, Django e supervisão docente | MVP · aguardando auditoria |
+| **[Expedição Numerix](https://github.com/leticiabsouza09/expedicao-numerix)** | Jogo educativo de matemática do 6º ao 9º ano, Flask e gamificação | Aguardando auditoria |
+| **Coleção de apostilas ADS** | 26 disciplinas, teoria, exercícios e mapas mentais | Em revisão |
+| **CaixaPro** | Gestão financeira e automação comercial, Python e bancos de dados | Em homologação |
+| **InvestPro IA** | Organização financeira, educação e visualização de dados | Em homologação |
+| **ClosetAI** | Moda, experiência de usuário e IA aplicada | Em desenvolvimento |
+| **Novalise Control** | Laboratório de sistemas multiagentes, automação e supervisão humana | Em desenvolvimento |
+
+Os materiais não públicos e repositórios privados permanecem restritos. A publicação das apostilas não faz parte deste perfil.
 
 ## Projetos de prática
 
