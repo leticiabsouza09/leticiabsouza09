@@ -81,7 +81,7 @@ Minha prática conecta engenharia de IA aplicada, desenvolvimento de sistemas, p
 | **[System Teacher](https://github.com/leticiabsouza09/system-teacher)** | Aprendizagem personalizada com IA, Django e supervisão docente | MVP · aguardando auditoria |
 | **[Expedição Numerix](https://github.com/leticiabsouza09/expedicao-numerix)** | Jogo educativo de matemática do 6º ao 9º ano, Flask e gamificação | Aguardando auditoria |
 | **Coleção de apostilas ADS** | 26 disciplinas, teoria, exercícios e mapas mentais | Em revisão |
-| **CaixaPro** | Gestão financeira e automação comercial, Python e bancos de dados | Em homologação |
+| <a href="https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/#projetos"><img src="https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/art/caixapro.png" alt="CaixaPro, ilustração conceitual de gestão comercial" width="88"/></a> **CaixaPro** | Gestão financeira e automação comercial: vendas, recebimentos, clientes, cobranças e fluxo de caixa. Python, Django e PostgreSQL | Em homologação |
 | **InvestPro IA** | Organização financeira, educação e visualização de dados | Em homologação |
 | **ClosetAI** | Moda, experiência de usuário e IA aplicada | Em desenvolvimento |
 | **Novalise Control** | Laboratório de sistemas multiagentes, automação e supervisão humana | Em desenvolvimento |
