@@ -105,6 +105,24 @@ Uma seleção de projetos públicos que desenvolvi durante meus estudos.
 </tr>
 </table>
 
+### Formação complementar — Descomplica e Rocketseat
+
+| Certificação | Instituição | Emissão |
+| --- | --- | --- |
+| BackEnd Developer | Descomplica Faculdade Digital | — |
+| Object-Oriented Developer | Descomplica Faculdade Digital | — |
+| Ferramentas e aplicações da inteligência artificial | Descomplica Faculdade Digital | — |
+| Introdução ao Desenvolvimento Web | Descomplica Faculdade Digital | — |
+| Programmer | Descomplica Faculdade Digital | — |
+| Basic FrontEnd | Descomplica Faculdade Digital | — |
+| Fundamentos de HTML e CSS | Rocketseat | ago. 2026 |
+| Fundamentos da programação Web | Rocketseat | mai. 2026 |
+| Desbloqueando a programação | Rocketseat | mai. 2026 |
+| O básico de Git e GitHub | Rocketseat | mar. 2026 |
+| NLW Operator - Iniciante | Rocketseat | mar. 2026 |
+
+[Consultar todas as credenciais no LinkedIn](https://www.linkedin.com/in/maria-leticia-souza/details/certifications/)
+
 ## Atividade no GitHub
 
 <img src="./assets/v3/activity.svg" alt="Painel de atividade pública no GitHub: contribuições no calendário anual, dias ativos e repositórios públicos, com animação em pixel art." width="100%"/>
