@@ -24,7 +24,7 @@
 
 <img align="right" src="./assets/v5/maria-avatar-living.svg" width="86" alt="Personagem ilustrada de Maria Letícia com um notebook"/>
 
-Formada em **Pedagogia** e graduanda em **Análise e Desenvolvimento de Sistemas** na Faculdade Descomplica.
+Formada em **Pedagogia**, especialista em **Coordenação Pedagógica** e graduanda em **Análise e Desenvolvimento de Sistemas** na Faculdade Descomplica.
 
 Tenho interesse em desenvolvimento de sistemas, inteligência artificial aplicada e automação. Busco conectar teoria e prática por meio de projetos próprios, explorando soluções para problemas reais.
 
@@ -42,6 +42,9 @@ Tenho interesse em desenvolvimento de sistemas, inteligência artificial aplicad
 
 **Análise e Desenvolvimento de Sistemas**  
 Faculdade Descomplica · em andamento
+
+**Pós-graduação lato sensu em Coordenação Pedagógica**  
+Centro Universitário Internacional UNINTER · 360 h · março de 2025
 
 **Pedagogia**  
 Ampli · concluída
@@ -105,10 +108,11 @@ Uma seleção de projetos públicos que desenvolvi durante meus estudos.
 </tr>
 </table>
 
-### Formação complementar — Descomplica e Rocketseat
+### Formação complementar — DIO, Descomplica e Rocketseat
 
 | Certificação | Instituição | Emissão |
 | --- | --- | --- |
+| Boas vindas ao Bootcamp AWS - Cibersegurança | DIO (Digital Innovation One) · 1 h | dez. 2026 |
 | BackEnd Developer | Descomplica Faculdade Digital | — |
 | Object-Oriented Developer | Descomplica Faculdade Digital | — |
 | Ferramentas e aplicações da inteligência artificial | Descomplica Faculdade Digital | — |
