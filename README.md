@@ -99,6 +99,10 @@ Uma seleção de projetos públicos que desenvolvi durante meus estudos.
 <td width="64" valign="middle"><img src="./assets/v5/medal-ia.svg" width="58" alt=""/></td>
 <td valign="middle"><b>Introdução à Ciência de Dados — Conceitos e Ferramentas</b><br/>Escola Nacional de Administração Pública (Enap) · 4 h · nota 100</td>
 </tr>
+<tr>
+<td width="64" valign="middle"><img src="./assets/v5/medal-ia.svg" width="58" alt=""/></td>
+<td valign="middle"><b>Introdução à Ciência de Dados — Tratamento de Dados</b><br/>Escola Nacional de Administração Pública (Enap) · 2 h · nota 100</td>
+</tr>
 </table>
 
 ## Atividade no GitHub
