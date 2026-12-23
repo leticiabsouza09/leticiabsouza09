@@ -2,9 +2,9 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/v3/maria-night.png"/>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/v3/maria-night-animated.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v5/maria-night-living.svg"/>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v4/maria-dawn.png"/>
-  <img src="./assets/v4/maria-dawn-animated.svg" alt="Maria Letícia. Estudante de ADS e inteligência artificial aplicada; cantinho de estudos em pixel art." width="100%"/>
+  <img src="./assets/v5/maria-dawn-living.svg" alt="Maria Letícia. Estudante de ADS e inteligência artificial aplicada; cantinho de estudos em pixel art." width="100%"/>
 </picture>
 
 **Desenvolvimento de sistemas · Produtos digitais · Inteligência artificial aplicada**
@@ -22,7 +22,7 @@
 
 ## Sobre mim
 
-<img align="right" src="./assets/v4/maria-sprite.png" width="86" alt="Personagem ilustrada de Maria Letícia com um notebook"/>
+<img align="right" src="./assets/v5/maria-avatar-living.svg" width="86" alt="Personagem ilustrada de Maria Letícia com um notebook"/>
 
 Formada em **Pedagogia** e graduanda em **Análise e Desenvolvimento de Sistemas** na Faculdade Descomplica.
 
@@ -67,7 +67,7 @@ Conhecimentos em desenvolvimento por meio de estudos e prática.
 
 <img src="./assets/v3/skill-lab.svg" alt="Python, SQL, HTML, CSS, Git e GitHub — tecnologias em aprendizado." width="100%"/>
 
-Inteligência artificial generativa · Engenharia de prompts · Automação
+<img src="./assets/v5/ai-lab.svg" alt="Laboratório de estudos: IA generativa, dados, Python, SQL, automação, agentes e engenharia de prompts." width="100%"/>
 
 ## Projetos de prática
 
@@ -75,10 +75,10 @@ Uma seleção de projetos públicos que desenvolvi durante meus estudos.
 
 <div align="center">
 
-<a href="https://github.com/leticiabsouza09/encantos-literarios"><img src="./assets/v4/project-encantos.svg" alt="Encantos Literários — landing page de um clube de assinatura" width="48%"/></a>
-<a href="https://github.com/leticiabsouza09/calculadora-redonda"><img src="./assets/v4/project-calculadora.svg" alt="Calculadora Redonda — aplicação desktop em Python e Tkinter" width="48%"/></a>
-<a href="https://github.com/leticiabsouza09/travelgram"><img src="./assets/v4/project-travelgram.svg" alt="Travelgram — perfil fictício de viagens em HTML e CSS" width="48%"/></a>
-<a href="https://github.com/leticiabsouza09/tech-news-portal"><img src="./assets/v4/project-technews.svg" alt="Tech News — portal de notícias de tecnologia" width="48%"/></a>
+<a href="https://github.com/leticiabsouza09/encantos-literarios"><img src="./assets/v5/project-encantos-living.svg" alt="Encantos Literários — landing page de um clube de assinatura" width="48%"/></a>
+<a href="https://github.com/leticiabsouza09/calculadora-redonda"><img src="./assets/v5/project-calculadora-living.svg" alt="Calculadora Redonda — aplicação desktop em Python e Tkinter" width="48%"/></a>
+<a href="https://github.com/leticiabsouza09/travelgram"><img src="./assets/v5/project-travelgram-living.svg" alt="Travelgram — perfil fictício de viagens em HTML e CSS" width="48%"/></a>
+<a href="https://github.com/leticiabsouza09/tech-news-portal"><img src="./assets/v5/project-technews-living.svg" alt="Tech News — portal de notícias de tecnologia" width="48%"/></a>
 
 [Todos os repositórios públicos](https://github.com/leticiabsouza09?tab=repositories)
 
@@ -86,8 +86,16 @@ Uma seleção de projetos públicos que desenvolvi durante meus estudos.
 
 ## Certificações
 
-- **FluêncIA em Inteligência Artificial** — Fundação Bradesco
-- **Engenharia de prompt eficaz para servidores públicos** — Escola Nacional de Administração Pública (Enap)
+<table>
+<tr>
+<td width="64" valign="middle"><img src="./assets/v5/medal-ia.svg" width="58" alt=""/></td>
+<td valign="middle"><b>FluêncIA em Inteligência Artificial</b><br/>Fundação Bradesco</td>
+</tr>
+<tr>
+<td width="64" valign="middle"><img src="./assets/v5/medal-prompt.svg" width="58" alt=""/></td>
+<td valign="middle"><b>Engenharia de prompt eficaz para servidores públicos</b><br/>Escola Nacional de Administração Pública (Enap)</td>
+</tr>
+</table>
 
 ## Atividade no GitHub
 
