@@ -74,7 +74,7 @@ Conhecimentos em desenvolvimento por meio de estudos e prática.
 
 ## Projetos em destaque
 
-Minha prática conecta engenharia de IA aplicada, desenvolvimento de sistemas, produtos digitais e educação. Os projetos abaixo estão em desenvolvimento, homologação ou revisão — não representam lançamentos comerciais concluídos.
+Minha prática conecta engenharia de IA aplicada, desenvolvimento de sistemas, produtos digitais e educação. **Todos os sete projetos em destaque estão em andamento**, em diferentes etapas de desenvolvimento, prototipagem, homologação ou revisão. Não são apresentados como produtos finalizados ou lançamentos comerciais concluídos.
 
 | Projeto | Área | Situação |
 | --- | --- | --- |
