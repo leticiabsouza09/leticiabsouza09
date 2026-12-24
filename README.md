@@ -108,6 +108,10 @@ Uma seleção de projetos públicos que desenvolvi durante meus estudos.
 <table>
 <tr>
 <td width="64" valign="middle"><img src="./assets/v5/medal-ia.svg" width="58" alt=""/></td>
+<td valign="middle"><b>Análise de dados: uma leitura crítica das informações</b><br/>Escola Nacional de Administração Pública (Enap) · 23 h · nota 91,6 · 24/12/2026</td>
+</tr>
+<tr>
+<td width="64" valign="middle"><img src="./assets/v5/medal-ia.svg" width="58" alt=""/></td>
 <td valign="middle"><b>FluêncIA em Inteligência Artificial</b><br/>Fundação Bradesco · 4 h</td>
 </tr>
 <tr>
