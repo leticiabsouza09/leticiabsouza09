@@ -144,7 +144,6 @@ Uma seleção de projetos públicos que desenvolvi durante meus estudos.
 | Desbloqueando a programação | Rocketseat | mai. 2026 |
 | O básico de Git e GitHub | Rocketseat | mar. 2026 |
 | NLW Operator - Iniciante | Rocketseat | mar. 2026 |
-
 | Full-Stack Development | Mimo | 29/03/2026 |
 | JavaScript | Mimo | 29/03/2026 |
 | SQL | Mimo | 29/03/2026 |
