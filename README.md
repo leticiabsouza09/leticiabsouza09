@@ -78,13 +78,13 @@ Minha prática conecta engenharia de IA aplicada, desenvolvimento de sistemas, p
 
 | Projeto | Área | Situação |
 | --- | --- | --- |
-| **[System Teacher](https://github.com/leticiabsouza09/system-teacher)** | Aprendizagem personalizada com IA, Django e supervisão docente | MVP · aguardando auditoria |
-| **[Expedição Numerix](https://github.com/leticiabsouza09/expedicao-numerix)** | Jogo educativo de matemática do 6º ao 9º ano, Flask e gamificação | Aguardando auditoria |
-| **Coleção de apostilas ADS** | 26 disciplinas, teoria, exercícios e mapas mentais | Em revisão |
-| <a href="https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/#projetos"><img src="https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/art/caixapro.png" alt="CaixaPro, ilustração conceitual de gestão comercial" width="88"/></a> **CaixaPro** | Gestão financeira e automação comercial: vendas, recebimentos, clientes, cobranças e fluxo de caixa. Python, Django e PostgreSQL | Em homologação |
-| **InvestPro IA** | Organização financeira, educação e visualização de dados | Em homologação |
-| **ClosetAI** | Moda, experiência de usuário e IA aplicada | Em desenvolvimento |
-| **Novalise Control** | Laboratório de sistemas multiagentes, automação e supervisão humana | Em desenvolvimento |
+| <img src="./assets/projetos/teacher.png" width="72" alt=""/><br/>**[System Teacher](https://github.com/leticiabsouza09/system-teacher)** | Aprendizagem personalizada com IA, Django e supervisão docente | MVP · aguardando auditoria |
+| <img src="./assets/projetos/numerix.png" width="72" alt=""/><br/>**[Expedição Numerix](https://github.com/leticiabsouza09/expedicao-numerix)** | Jogo educativo de matemática do 6º ao 9º ano, Flask e gamificação | Aguardando auditoria |
+| <img src="./assets/projetos/ads.png" width="72" alt=""/><br/>**Coleção de apostilas ADS** | 26 disciplinas, teoria, exercícios e mapas mentais | Em revisão |
+| <img src="./assets/projetos/caixapro.png" width="72" alt=""/><br/>**[CaixaPro](https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/#projetos)** | Gestão financeira e automação comercial: vendas, recebimentos, clientes, cobranças e fluxo de caixa. Python, Django e PostgreSQL | Em homologação |
+| <img src="./assets/projetos/investpro.png" width="72" alt=""/><br/>**InvestPro IA** | Organização financeira, educação e visualização de dados | Em homologação |
+| <img src="./assets/projetos/closet.png" width="72" alt=""/><br/>**ClosetAI** | Moda, experiência de usuário e IA aplicada | Em desenvolvimento |
+| <img src="./assets/projetos/novalise.png" width="72" alt=""/><br/>**Novalise Control** | Laboratório de sistemas multiagentes, automação e supervisão humana | Em desenvolvimento |
 
 Os materiais não públicos e repositórios privados permanecem restritos. A publicação das apostilas não faz parte deste perfil.
 
@@ -94,10 +94,10 @@ Uma seleção de projetos públicos que desenvolvi durante meus estudos.
 
 <div align="center">
 
-<a href="https://github.com/leticiabsouza09/encantos-literarios"><img src="./assets/v5/project-encantos-living.svg" alt="Encantos Literários — landing page de um clube de assinatura" width="48%"/></a>
-<a href="https://github.com/leticiabsouza09/calculadora-redonda"><img src="./assets/v5/project-calculadora-living.svg" alt="Calculadora Redonda — aplicação desktop em Python e Tkinter" width="48%"/></a>
-<a href="https://github.com/leticiabsouza09/travelgram"><img src="./assets/v5/project-travelgram-living.svg" alt="Travelgram — perfil fictício de viagens em HTML e CSS" width="48%"/></a>
-<a href="https://github.com/leticiabsouza09/tech-news-portal"><img src="./assets/v5/project-technews-living.svg" alt="Tech News — portal de notícias de tecnologia" width="48%"/></a>
+<a href="https://github.com/leticiabsouza09/encantos-literarios"><img src="./assets/projetos/encantos.svg" alt="Encantos Literários — landing page de um clube de assinatura" width="48%"/></a>
+<a href="https://github.com/leticiabsouza09/calculadora-redonda"><img src="./assets/projetos/calculadora.svg" alt="Calculadora Redonda — aplicação desktop em Python e Tkinter" width="48%"/></a>
+<a href="https://github.com/leticiabsouza09/travelgram"><img src="./assets/projetos/travelgram.svg" alt="Travelgram — perfil fictício de viagens em HTML e CSS" width="48%"/></a>
+<a href="https://github.com/leticiabsouza09/tech-news-portal"><img src="./assets/projetos/technews.svg" alt="Tech News — portal de notícias de tecnologia" width="48%"/></a>
 
 [Todos os repositórios públicos](https://github.com/leticiabsouza09?tab=repositories)
 
