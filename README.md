@@ -128,7 +128,7 @@ Uma seleção de projetos públicos que desenvolvi durante meus estudos.
 </tr>
 </table>
 
-### Formação complementar — DIO, Descomplica e Rocketseat
+### Formação complementar — DIO, Descomplica, Rocketseat e Mimo
 
 | Certificação | Instituição | Emissão |
 | --- | --- | --- |
@@ -144,6 +144,11 @@ Uma seleção de projetos públicos que desenvolvi durante meus estudos.
 | Desbloqueando a programação | Rocketseat | mai. 2026 |
 | O básico de Git e GitHub | Rocketseat | mar. 2026 |
 | NLW Operator - Iniciante | Rocketseat | mar. 2026 |
+
+| Full-Stack Development | Mimo | 29/03/2026 |
+| JavaScript | Mimo | 29/03/2026 |
+| SQL | Mimo | 29/03/2026 |
+| Game Development with AI | Mimo | 29/03/2026 |
 
 [Consultar todas as credenciais no LinkedIn](https://www.linkedin.com/in/maria-leticia-souza/details/certifications/)
 
