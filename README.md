@@ -128,10 +128,11 @@ Uma seleção de projetos públicos que desenvolvi durante meus estudos.
 </tr>
 </table>
 
-### Formação complementar — DIO, Descomplica, Rocketseat e Mimo
+### Formação complementar — AWS, DIO, Descomplica, Rocketseat e Mimo
 
 | Certificação | Instituição | Emissão |
 | --- | --- | --- |
+| Introduction to AWS DevOps Agent (Português) | AWS Training & Certification · Curso concluído | 25/12/2026 |
 | Boas vindas ao Bootcamp AWS - Cibersegurança | DIO (Digital Innovation One) · 1 h | dez. 2026 |
 | BackEnd Developer | Descomplica Faculdade Digital | — |
 | Object-Oriented Developer | Descomplica Faculdade Digital | — |
