@@ -13,7 +13,7 @@
 
 Da educação à tecnologia: estudo e desenvolvo soluções digitais com foco em IA, automação e problemas reais.
 
-[**Conheça meu portfólio**](https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/) · [**Conecte-se comigo no LinkedIn**](https://www.linkedin.com/in/maria-leticia-souza/)
+[**Conheça meu portfólio**](https://leticiabsouza09.github.io/) · [**Conecte-se comigo no LinkedIn**](https://www.linkedin.com/in/maria-leticia-souza/)
 
 <a href="#sobre-mim"><img src="./assets/v3/about.svg" alt="Sobre mim" width="48%"/></a>
 <a href="#jornada"><img src="./assets/v3/journey.svg" alt="Minha jornada" width="48%"/></a>
@@ -98,9 +98,9 @@ Minha prática conecta engenharia de IA aplicada, desenvolvimento de sistemas, p
 
 <div align="center">
 
-<a href="https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/#projetos"><img src="https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/art/caixapro.png" alt="Ilustração conceitual do CaixaPro" width="31%"/></a>
-<a href="https://github.com/leticiabsouza09/system-teacher"><img src="https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/art/teacher.png" alt="Ilustração conceitual do System Teacher" width="31%"/></a>
-<a href="https://github.com/leticiabsouza09/expedicao-numerix"><img src="https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/art/numerix.png" alt="Ilustração conceitual da Expedição Numerix" width="31%"/></a>
+<a href="https://leticiabsouza09.github.io/#projetos"><img src="https://leticiabsouza09.github.io/art/caixapro.png" alt="Ilustração conceitual do CaixaPro" width="31%"/></a>
+<a href="https://github.com/leticiabsouza09/system-teacher"><img src="https://leticiabsouza09.github.io/art/teacher.png" alt="Ilustração conceitual do System Teacher" width="31%"/></a>
+<a href="https://github.com/leticiabsouza09/expedicao-numerix"><img src="https://leticiabsouza09.github.io/art/numerix.png" alt="Ilustração conceitual da Expedição Numerix" width="31%"/></a>
 
 <sub>Ilustrações conceituais dos projetos, não capturas das interfaces reais.</sub>
 
@@ -116,7 +116,7 @@ Minha prática conecta engenharia de IA aplicada, desenvolvimento de sistemas, p
 | **ClosetAI** | Assistente de estilo pessoal com IA, experiência de usuário e prototipagem. Figma e Base44 | Em desenvolvimento |
 | **Coleção de apostilas ADS** | Material de estudo de 26 disciplinas, com teoria, exercícios e mapas mentais | Em revisão |
 
-[**Ver projetos e detalhes no portfólio**](https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/#projetos)
+[**Ver projetos e detalhes no portfólio**](https://leticiabsouza09.github.io/#projetos)
 
 Os materiais não públicos e repositórios privados permanecem restritos. A publicação das apostilas não faz parte deste perfil.
 
@@ -205,7 +205,7 @@ Cursos e credenciais de formação complementar, organizados por relevância par
 <a href="https://www.instagram.com/latissa_ss/"><img src="./assets/v3/contact-instagram.svg" alt="Instagram" width="29%"/></a>
 <a href="mailto:leticiabsouza09@gmail.com"><img src="./assets/v3/contact-email.svg" alt="E-mail" width="29%"/></a>
 
-[Portfólio pessoal](https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/) · [GitHub](https://github.com/leticiabsouza09)
+[Portfólio pessoal](https://leticiabsouza09.github.io/) · [GitHub](https://github.com/leticiabsouza09)
 
 <img src="./assets/pixel-code-divider.svg" alt="" width="100%"/>
 
