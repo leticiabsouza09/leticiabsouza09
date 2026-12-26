@@ -7,7 +7,13 @@
   <img src="./assets/v5/maria-dawn-living.svg" alt="Maria Letícia. Estudante de ADS e inteligência artificial aplicada; cantinho de estudos em pixel art." width="100%"/>
 </picture>
 
-**Desenvolvimento de sistemas · Produtos digitais · Inteligência artificial aplicada**
+# Maria Letícia
+
+**Estudante de ADS · Desenvolvimento de sistemas · Inteligência artificial aplicada**
+
+Da educação à tecnologia: estudo e desenvolvo soluções digitais com foco em IA, automação e problemas reais.
+
+[**Conheça meu portfólio**](https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/) · [**Conecte-se comigo no LinkedIn**](https://www.linkedin.com/in/maria-leticia-souza/)
 
 <a href="#sobre-mim"><img src="./assets/v3/about.svg" alt="Sobre mim" width="48%"/></a>
 <a href="#jornada"><img src="./assets/v3/journey.svg" alt="Minha jornada" width="48%"/></a>
@@ -26,9 +32,9 @@
 
 Formada em **Pedagogia**, especialista em **Coordenação Pedagógica** e graduanda em **Análise e Desenvolvimento de Sistemas** na Faculdade Descomplica.
 
-Tenho interesse em desenvolvimento de sistemas, inteligência artificial aplicada e automação. Busco conectar teoria e prática por meio de projetos próprios, explorando soluções para problemas reais.
+Minha trajetória une educação, tecnologia e desenvolvimento de produtos. Aplico o que aprendo em projetos próprios de gestão, educação, automação e inteligência artificial, passando por pesquisa, prototipagem, implementação e validação.
 
-**Objetivo profissional:** construir minha trajetória em Engenharia de IA Aplicada.
+**Direção profissional:** Engenharia de IA Aplicada, com interesse em sistemas multiagentes, integração de APIs e soluções responsáveis de IA.
 
 ## Jornada
 
@@ -41,7 +47,7 @@ Tenho interesse em desenvolvimento de sistemas, inteligência artificial aplicad
 ### Formação
 
 **Análise e Desenvolvimento de Sistemas**  
-Faculdade Descomplica · em andamento
+Faculdade Descomplica · em andamento · previsão de conclusão em 2028
 
 **Pós-graduação lato sensu em Coordenação Pedagógica**  
 Centro Universitário Internacional UNINTER · 360 h · março de 2025
@@ -66,25 +72,51 @@ Ampli · concluída
 
 ## Habilidades
 
-Conhecimentos em desenvolvimento por meio de estudos e prática.
+Conhecimentos em desenvolvimento por meio de estudos e prática — tecnologias utilizadas ou exploradas nos meus projetos, sem atribuição de níveis de proficiência.
 
 <img src="./assets/v3/skill-lab.svg" alt="Python, SQL, HTML, CSS, Git e GitHub — tecnologias em aprendizado." width="100%"/>
 
 <img src="./assets/v5/ai-lab.svg" alt="Laboratório de estudos: IA generativa, dados, Python, SQL, automação, agentes e engenharia de prompts." width="100%"/>
 
+| Área | Conhecimentos em desenvolvimento |
+| --- | --- |
+| Desenvolvimento | Python, Django, Flask, JavaScript, HTML e CSS |
+| Dados e integração | SQL, PostgreSQL, APIs REST e análise de dados |
+| Inteligência artificial | Engenharia de prompts, RAG, agentes, avaliação de respostas e automação |
+| Engenharia de software | Git, GitHub, testes, documentação e revisão de código |
+| Design e produto | UI/UX, Figma, prototipagem e acessibilidade |
+
+### Como trabalho com IA
+
+- Pesquisar e validar informações em fontes confiáveis antes de implementar.
+- Priorizar respostas verificáveis, testes e revisão de resultados.
+- Proteger dados privados e exigir autorização humana para ações sensíveis.
+
 ## Projetos em destaque
 
 Minha prática conecta engenharia de IA aplicada, desenvolvimento de sistemas, produtos digitais e educação. **Todos os sete projetos em destaque estão em andamento**, em diferentes etapas de desenvolvimento, prototipagem, homologação ou revisão. Não são apresentados como produtos finalizados ou lançamentos comerciais concluídos.
 
-| Projeto | Área | Situação |
+<div align="center">
+
+<a href="https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/#projetos"><img src="https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/art/caixapro.png" alt="Ilustração conceitual do CaixaPro" width="31%"/></a>
+<a href="https://github.com/leticiabsouza09/system-teacher"><img src="https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/art/teacher.png" alt="Ilustração conceitual do System Teacher" width="31%"/></a>
+<a href="https://github.com/leticiabsouza09/expedicao-numerix"><img src="https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/art/numerix.png" alt="Ilustração conceitual da Expedição Numerix" width="31%"/></a>
+
+<sub>Ilustrações conceituais dos projetos, não capturas das interfaces reais.</sub>
+
+</div>
+
+| Projeto | Propósito e tecnologias | Etapa atual |
 | --- | --- | --- |
-| **[System Teacher](https://github.com/leticiabsouza09/system-teacher)** | Aprendizagem personalizada com IA, Django e supervisão docente | MVP · aguardando auditoria |
-| **[Expedição Numerix](https://github.com/leticiabsouza09/expedicao-numerix)** | Jogo educativo de matemática do 6º ao 9º ano, Flask e gamificação | Aguardando auditoria |
-| **Coleção de apostilas ADS** | 26 disciplinas, teoria, exercícios e mapas mentais | Em revisão |
-| <a href="https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/#projetos"><img src="https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/art/caixapro.png" alt="CaixaPro, ilustração conceitual de gestão comercial" width="88"/></a> **CaixaPro** | Gestão financeira e automação comercial: vendas, recebimentos, clientes, cobranças e fluxo de caixa. Python, Django e PostgreSQL | Em homologação |
-| **InvestPro IA** | Organização financeira, educação e visualização de dados | Em homologação |
-| **ClosetAI** | Moda, experiência de usuário e IA aplicada | Em desenvolvimento |
-| **Novalise Control** | Laboratório de sistemas multiagentes, automação e supervisão humana | Em desenvolvimento |
+| **Novalise Control** | Laboratório de IA multiagente: orquestração, automação e supervisão humana. Python, PostgreSQL e HTML | Em desenvolvimento · integração em validação |
+| **CaixaPro** | Gestão comercial desktop: vendas, recebimentos, clientes, cobranças e fluxo de caixa. Python, Django e PostgreSQL | Em homologação |
+| **InvestPro IA** | Organização financeira, educação, visualização de dados e acessibilidade. Django, JavaScript, PostgreSQL e APIs | Em homologação |
+| **[System Teacher](https://github.com/leticiabsouza09/system-teacher)** | Aprendizagem personalizada com IA e supervisão docente. Django e Django REST Framework | MVP · aguardando auditoria |
+| **[Expedição Numerix](https://github.com/leticiabsouza09/expedicao-numerix)** | Jogo educativo de matemática do 6º ao 9º ano. Python, Flask e gamificação | Aguardando auditoria |
+| **ClosetAI** | Assistente de estilo pessoal com IA, experiência de usuário e prototipagem. Figma e Base44 | Em desenvolvimento |
+| **Coleção de apostilas ADS** | Material de estudo de 26 disciplinas, com teoria, exercícios e mapas mentais | Em revisão |
+
+[**Ver projetos e detalhes no portfólio**](https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/#projetos)
 
 Os materiais não públicos e repositórios privados permanecem restritos. A publicação das apostilas não faz parte deste perfil.
 
@@ -105,7 +137,13 @@ Uma seleção de projetos públicos que desenvolvi durante meus estudos.
 
 ## Certificações
 
+Cursos e credenciais de formação complementar, organizados por relevância para minha trajetória em IA e desenvolvimento.
+
 <table>
+<tr>
+<td width="64" valign="middle"><img src="./assets/v5/medal-ia.svg" width="58" alt=""/></td>
+<td valign="middle"><b>Introduction to AWS DevOps Agent (Português)</b><br/>AWS Training &amp; Certification · curso concluído · 25/12/2026</td>
+</tr>
 <tr>
 <td width="64" valign="middle"><img src="./assets/v5/medal-ia.svg" width="58" alt=""/></td>
 <td valign="middle"><b>Análise de dados: uma leitura crítica das informações</b><br/>Escola Nacional de Administração Pública (Enap) · 23 h · nota 91,6 · 24/12/2026</td>
@@ -128,11 +166,10 @@ Uma seleção de projetos públicos que desenvolvi durante meus estudos.
 </tr>
 </table>
 
-### Formação complementar — AWS, DIO, Descomplica, Rocketseat e Mimo
+### Formação complementar — DIO, Descomplica, Rocketseat e Mimo
 
 | Certificação | Instituição | Emissão |
 | --- | --- | --- |
-| Introduction to AWS DevOps Agent (Português) | AWS Training & Certification · Curso concluído | 25/12/2026 |
 | Boas vindas ao Bootcamp AWS - Cibersegurança | DIO (Digital Innovation One) · 1 h | dez. 2026 |
 | BackEnd Developer | Descomplica Faculdade Digital | — |
 | Object-Oriented Developer | Descomplica Faculdade Digital | — |
@@ -156,7 +193,7 @@ Uma seleção de projetos públicos que desenvolvi durante meus estudos.
 
 <img src="./assets/v3/activity.svg" alt="Painel de atividade pública no GitHub: contribuições no calendário anual, dias ativos e repositórios públicos, com animação em pixel art." width="100%"/>
 
-<sub>Dados exibidos no perfil público do GitHub. A animação percorre o calendário sem alterar os dados.</sub>
+<sub>Visualização ilustrada de atividade pública. Os números atuais podem ser consultados diretamente no GitHub.</sub>
 
 [Explorar repositórios públicos](https://github.com/leticiabsouza09?tab=repositories) · [Consultar contribuições](https://github.com/leticiabsouza09?tab=overview)
 
@@ -167,6 +204,8 @@ Uma seleção de projetos públicos que desenvolvi durante meus estudos.
 <a href="https://www.linkedin.com/in/maria-leticia-souza"><img src="./assets/v3/contact-linkedin.svg" alt="LinkedIn" width="29%"/></a>
 <a href="https://www.instagram.com/latissa_ss/"><img src="./assets/v3/contact-instagram.svg" alt="Instagram" width="29%"/></a>
 <a href="mailto:leticiabsouza09@gmail.com"><img src="./assets/v3/contact-email.svg" alt="E-mail" width="29%"/></a>
+
+[Portfólio pessoal](https://leticia-souza-portfolio.orderlydeck64.chatgpt.site/) · [GitHub](https://github.com/leticiabsouza09)
 
 <img src="./assets/pixel-code-divider.svg" alt="" width="100%"/>
 
