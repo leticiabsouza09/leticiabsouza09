@@ -202,7 +202,7 @@ Cursos e credenciais de formação complementar, organizados por relevância par
 <div align="center">
 
 <a href="https://www.linkedin.com/in/maria-leticia-souza"><img src="./assets/v3/contact-linkedin.svg" alt="LinkedIn" width="29%"/></a>
-<a href="https://www.instagram.com/latissa_ss/"><img src="./assets/v3/contact-instagram.svg" alt="Instagram" width="29%"/></a>
+<a href="https://www.instagram.com/_leticia.exe/"><img src="./assets/v3/contact-instagram.svg" alt="Instagram Tech (@_leticia.exe)" width="29%"/></a>
 <a href="mailto:leticiabsouza09@gmail.com"><img src="./assets/v3/contact-email.svg" alt="E-mail" width="29%"/></a>
 
 [Portfólio pessoal](https://leticiabsouza09.github.io/) · [GitHub](https://github.com/leticiabsouza09)
