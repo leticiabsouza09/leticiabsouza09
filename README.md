@@ -13,6 +13,8 @@
 
 Da educação à tecnologia: estudo e desenvolvo soluções digitais com foco em IA, automação e problemas reais.
 
+**Em busca de estágio em Dados, IA Aplicada e Automação.**
+
 [**Conheça meu portfólio**](https://leticiabsouza09.github.io/) · [**Conecte-se comigo no LinkedIn**](https://www.linkedin.com/in/maria-leticia-souza/)
 
 <a href="#sobre-mim"><img src="./assets/v3/about.svg" alt="Sobre mim" width="48%"/></a>
