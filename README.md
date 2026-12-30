@@ -157,6 +157,10 @@ Cursos e credenciais de formação complementar, organizados por relevância par
 <td valign="middle"><b>FluêncIA em Inteligência Artificial</b><br/>Fundação Bradesco · 4 h</td>
 </tr>
 <tr>
+<td width="64" valign="middle"><img src="./assets/v5/medal-ia.svg" width="58" alt=""/></td>
+<td valign="middle"><b>Inteligência Artificial para Estudantes</b><br/>Fundação Bradesco · 4 h · 27/05/2026</td>
+</tr>
+<tr>
 <td width="64" valign="middle"><img src="./assets/v5/medal-prompt.svg" width="58" alt=""/></td>
 <td valign="middle"><b>Engenharia de prompt eficaz para servidores públicos</b><br/>Escola Nacional de Administração Pública (Enap) · 2 h · nota 100</td>
 </tr>
