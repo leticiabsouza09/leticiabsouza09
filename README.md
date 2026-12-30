@@ -113,10 +113,12 @@ Minha prática conecta engenharia de IA aplicada, desenvolvimento de sistemas, p
 | **Novalise Control** | Laboratório de IA multiagente: orquestração, automação e supervisão humana. Python, PostgreSQL e HTML | Em desenvolvimento · integração em validação |
 | **CaixaPro** | Gestão comercial desktop: vendas, recebimentos, clientes, cobranças e fluxo de caixa. Python, Django e PostgreSQL | Em homologação |
 | **InvestPro IA** | Organização financeira, educação, visualização de dados e acessibilidade. Django, JavaScript, PostgreSQL e APIs | Em homologação |
-| **[System Teacher](https://github.com/leticiabsouza09/system-teacher)** | Aprendizagem personalizada com IA e supervisão docente. Django e Django REST Framework | MVP · aguardando auditoria |
-| **[Expedição Numerix](https://github.com/leticiabsouza09/expedicao-numerix)** | Jogo educativo de matemática do 6º ao 9º ano. Python, Flask e gamificação | Aguardando auditoria |
+| **[System Teacher](https://github.com/leticiabsouza09/system-teacher)** | Aprendizagem personalizada com IA e supervisão docente. Django e Django REST Framework | MVP documentado · demonstração indicada no repositório · auditoria pendente |
+| **[Expedição Numerix](https://github.com/leticiabsouza09/expedicao-numerix)** | Jogo educativo de matemática do 6º ao 9º ano. Python, Flask e gamificação | Em desenvolvimento · desafios e ranking documentados · auditoria pendente |
 | **ClosetAI** | Assistente de estilo pessoal com IA, experiência de usuário e prototipagem. Figma e Base44 | Em desenvolvimento |
 | **Coleção de apostilas ADS** | Material de estudo de 26 disciplinas, com teoria, exercícios e mapas mentais | Em revisão |
+
+**Atualização de 30/12/2026:** os repositórios públicos do System Teacher e da Expedição Numerix documentam avanços nas funcionalidades. Os demais projetos continuam nas etapas indicadas acima. Nenhum é apresentado como produto finalizado.
 
 [**Ver projetos e detalhes no portfólio**](https://leticiabsouza09.github.io/#projetos)
 
