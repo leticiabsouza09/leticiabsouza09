@@ -36,6 +36,8 @@ Formada em **Pedagogia**, especialista em **Coordenação Pedagógica** e gradua
 
 Minha trajetória une educação, tecnologia e desenvolvimento de produtos. Aplico o que aprendo em projetos próprios de gestão, educação, automação e inteligência artificial, passando por pesquisa, prototipagem, implementação e validação.
 
+**Experiência profissional:** Auxiliar administrativa desde novembro de 2023, com atuação em controle de vendas e pagamentos, acompanhamento de saldos, planilhas e rotinas de cobrança.
+
 **Direção profissional:** Engenharia de IA Aplicada, com interesse em sistemas multiagentes, integração de APIs e soluções responsáveis de IA.
 
 ## Jornada
@@ -164,7 +166,7 @@ Cursos e credenciais de formação complementar, organizados por relevância par
 </tr>
 <tr>
 <td width="64" valign="middle"><img src="./assets/v5/medal-prompt.svg" width="58" alt=""/></td>
-<td valign="middle"><b>Engenharia de prompt eficaz para servidores públicos</b><br/>Escola Nacional de Administração Pública (Enap) · 2 h · nota 100</td>
+<td valign="middle"><b>Engenharia de prompt eficaz para servidores públicos</b><br/>Escola Nacional de Administração Pública (Enap) · 2 h · nota 100 · 22/12/2026</td>
 </tr>
 <tr>
 <td width="64" valign="middle"><img src="./assets/v5/medal-ia.svg" width="58" alt=""/></td>
