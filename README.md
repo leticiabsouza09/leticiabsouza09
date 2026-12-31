@@ -38,6 +38,8 @@ Minha trajetória une educação, tecnologia e desenvolvimento de produtos. Apli
 
 **Experiência profissional:** Auxiliar administrativa desde novembro de 2023, com atuação em controle de vendas e pagamentos, acompanhamento de saldos, planilhas e rotinas de cobrança.
 
+**Experiência em educação:** Inspetora de alunos de setembro de 2022 a novembro de 2024, inicialmente em estágio não obrigatório e efetivada em setembro de 2023.
+
 **Direção profissional:** Engenharia de IA Aplicada, com interesse em sistemas multiagentes, integração de APIs e soluções responsáveis de IA.
 
 ## Jornada
