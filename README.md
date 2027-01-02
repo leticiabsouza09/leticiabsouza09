@@ -25,7 +25,7 @@ Da educação à tecnologia: estudo e desenvolvo soluções digitais com foco em
 
 ## Sobre mim
 
-<img align="right" src="https://leticiabsouza09.github.io/art/maria-avatar.jpg" width="86" alt="Personagem ilustrada de Maria Letícia com um notebook"/>
+<img align="right" src="./assets/v6/maria-laptop.png" width="100" alt="Personagem de corpo inteiro de Maria Letícia segurando um notebook"/>
 
 Formada em **Pedagogia**, especialista em **Coordenação Pedagógica** e graduanda em **Análise e Desenvolvimento de Sistemas** na Faculdade Descomplica.
 
@@ -67,6 +67,8 @@ Ampli · concluída
 - Programação e bancos de dados
 - Automação e agentes de IA
 
+<p align="center"><img src="./assets/v6/maria-estudos.png" width="76" alt="Personagem de Maria Letícia em pé lendo um livro"/></p>
+
 </td>
 </tr>
 </table>
@@ -92,6 +94,8 @@ Conhecimentos em desenvolvimento por meio de estudos e prática — tecnologias 
 - Pesquisar e validar informações em fontes confiáveis antes de implementar.
 - Priorizar respostas verificáveis, testes e revisão de resultados.
 - Proteger dados privados e exigir autorização humana para ações sensíveis.
+
+<p align="center"><img src="./assets/v6/maria-ia.png" width="96" alt="Personagem de Maria Letícia usando um tablet ao lado de um pequeno robô"/></p>
 
 ## Projetos em destaque
 
@@ -209,6 +213,8 @@ Cursos e credenciais de formação complementar, organizados por relevância par
 ## Contato
 
 <div align="center">
+
+<img src="./assets/v6/maria-contato.png" width="84" alt="Personagem de Maria Letícia acenando com uma xícara de café"/>
 
 <a href="https://www.linkedin.com/in/maria-leticia-souza"><img src="./assets/v3/contact-linkedin.svg" alt="LinkedIn" width="29%"/></a>
 <a href="https://www.instagram.com/_leticia.exe/"><img src="./assets/v3/contact-instagram.svg" alt="Instagram Tech (@_leticia.exe)" width="29%"/></a>
