@@ -1,11 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="./assets/v3/maria-night.png"/>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/v5/maria-night-living.svg"/>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/v4/maria-dawn.png"/>
-  <img src="./assets/v5/maria-dawn-living.svg" alt="Maria Letícia. Estudante de ADS e inteligência artificial aplicada; cantinho de estudos em pixel art." width="100%"/>
-</picture>
+<img src="./assets/v6/maria-portfolio-living.svg" alt="Maria Letícia — portfólio de projetos em pixel art, ADS e inteligência artificial aplicada." width="100%"/>
 
 # Maria Letícia
 
@@ -30,7 +25,7 @@ Da educação à tecnologia: estudo e desenvolvo soluções digitais com foco em
 
 ## Sobre mim
 
-<img align="right" src="./assets/v5/maria-avatar-living.svg" width="86" alt="Personagem ilustrada de Maria Letícia com um notebook"/>
+<img align="right" src="https://leticiabsouza09.github.io/art/maria-avatar.jpg" width="86" alt="Personagem ilustrada de Maria Letícia com um notebook"/>
 
 Formada em **Pedagogia**, especialista em **Coordenação Pedagógica** e graduanda em **Análise e Desenvolvimento de Sistemas** na Faculdade Descomplica.
 
